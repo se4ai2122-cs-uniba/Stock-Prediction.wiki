@@ -20,13 +20,14 @@ Graphical Representation of Dataset:
 
 This project uses the following software and Python libraries:
 
-Python 3.7
-NumPy
-pandas
-quandl
-Keras
-Tensor-flow
-Jupyter Notebook
+* Python 3.7
+* NumPy
+* pandas
+* quandl
+* Keras
+* Tensor-flow
+* Jupyter Notebook
+
 
 
 
