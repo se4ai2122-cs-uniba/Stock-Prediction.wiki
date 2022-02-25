@@ -12,9 +12,21 @@ We will use dataset from Quandl (A website where you can find historical data of
 
 ![image](https://user-images.githubusercontent.com/95639326/155750895-88fe4744-1fc5-4e6c-9a76-7ca9444a975d.png)
 
-Graphical Representation of Dataset:-
+Graphical Representation of Dataset:
 
 ![image](https://user-images.githubusercontent.com/95639326/155755441-9292ba4c-e4b1-41b1-b5b7-064dce08397c.png)
+
+**Software and Libraries**
+
+This project uses the following software and Python libraries:
+
+Python 3.7
+NumPy
+pandas
+quandl
+Keras
+Tensor-flow
+Jupyter Notebook
 
 
 
