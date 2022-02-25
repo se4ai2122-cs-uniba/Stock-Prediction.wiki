@@ -6,16 +6,6 @@ In this project, we applied supervised learning methods to stock price trend for
 
 We compare these methods on bases of confidence value and analyzed that LSTM provide best result compare to KNN model and Linear regression.
 
-DATASET :-
-
-We will use dataset from Quandl (A website where you can find historical data of stocks) mainly the (TATAGLOBAL) stock.
-
-![image](https://user-images.githubusercontent.com/95639326/155750895-88fe4744-1fc5-4e6c-9a76-7ca9444a975d.png)
-
-Graphical Representation of Dataset:
-
-![image](https://user-images.githubusercontent.com/95639326/155755441-9292ba4c-e4b1-41b1-b5b7-064dce08397c.png)
-
 **Software and Libraries**
 
 This project uses the following software and Python libraries:
@@ -27,6 +17,18 @@ This project uses the following software and Python libraries:
 * Keras
 * Tensor-flow
 * Jupyter Notebook
+
+DATASET :
+
+We will use dataset from Quandl (A website where you can find historical data of stocks) mainly the (TATAGLOBAL) stock.
+
+![image](https://user-images.githubusercontent.com/95639326/155750895-88fe4744-1fc5-4e6c-9a76-7ca9444a975d.png)
+
+Graphical Representation of Dataset:
+
+![image](https://user-images.githubusercontent.com/95639326/155755441-9292ba4c-e4b1-41b1-b5b7-064dce08397c.png)
+
+
 
 
 
