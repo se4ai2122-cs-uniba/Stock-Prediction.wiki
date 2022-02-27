@@ -4,3 +4,5 @@ DVC usually runs along with Git. Git is used as usual to store and version code 
 
 ![image](https://user-images.githubusercontent.com/95639326/155764505-545dd4a1-22c1-423c-81bb-4e876c5d67c2.png)
 
+![dvc](https://user-images.githubusercontent.com/95639326/155896884-35d1c002-400c-4079-b37b-15f324a6b7bb.png)
+
