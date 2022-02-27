@@ -48,10 +48,30 @@ DVC usually runs along with Git. Git is used as usual to store and version code 
 
 ![image](https://user-images.githubusercontent.com/95639326/155764505-545dd4a1-22c1-423c-81bb-4e876c5d67c2.png)
 
+Train Dataset
+
+```
+dvc run -n train -d src/train.py -d data/stock_dataset.csv -o data/processed/X_train.csv -o data/processed/X_valid.csv -o data/processed/y_train.csv -o data/processed/y_valid.csv python src/train.py
+```
+
+Evaluate Dataset
+
+```
+dvc run -n evaluate -p evaluate.epochs,evaluate.batch_size,evaluate.verbose -d src/evaluate.py -d data/processed/X_valid.csv -d data/processed/X_train.csv -d data/processed/y_valid.csv -d data/processed/y_train.csv -o data/predicted/ python src/evaluate.py
+```
+
+Visualize
+
+Having built our pipeline, we need a good way to understand its structure. Seeing a graph of connected stages would help. DVC lets you do so without leaving the terminal!
+
+```
+dvc dag
+```
+
+
 ![dvc](https://user-images.githubusercontent.com/95639326/155896884-35d1c002-400c-4079-b37b-15f324a6b7bb.png)
 
 
-To run all the containers of the project, Docker is required.
 
 
 
