@@ -8,7 +8,7 @@ Insulate consumers from changes to the implementation.
 
 ![fast api](https://user-images.githubusercontent.com/95639326/156069551-d82a4920-6e63-491a-994c-f22728fa54cd.png)
 
-# Docker Container Stuff
+# Docker Container 
 
 What is Container?
 Containers offer a logical packaging mechanism in which applications can be abstracted from the environment in which they actually run. This decoupling allows container-based applications to be deployed easily and consistently, regardless of whether the target environment is a private data center, the public cloud, or even a developer’s personal laptop. Containerization provides a clean separation of concerns, as developers focus on their application logic and dependencies, while IT operations teams can focus on deployment and management without bothering with application details such as specific software versions and configurations specific to the app.
