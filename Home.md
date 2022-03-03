@@ -18,6 +18,30 @@ This project uses the following software and Python libraries:
 * Tensor-flow
 * Jupyter Notebook
 
+# Clone this repository
+
+```
+https://github.com/se4ai2122-cs-uniba/Stock-Prediction.git
+```
+
+Install libraries
+
+```
+pip install -r requirements.txt
+```
+
+Train Dataset
+
+```
+python src/train.py
+```
+
+Evaluate Dataset
+
+```
+python src/evaluate.py
+```
+
 DATASET :
 
 We will use dataset from Quandl (A website where you can find historical data of stocks) mainly the (TATAGLOBAL) stock.
