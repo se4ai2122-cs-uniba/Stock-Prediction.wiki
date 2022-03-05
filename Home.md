@@ -27,7 +27,7 @@ https://github.com/se4ai2122-cs-uniba/Stock-Prediction.git
 Install libraries
 
 ```
-pip install -r requirements.txt
+pip install -r src/requirements.txt
 ```
 
 Train Dataset
