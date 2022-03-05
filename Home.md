@@ -22,6 +22,7 @@ This project uses the following software and Python libraries:
 
 ```
 https://github.com/se4ai2122-cs-uniba/Stock-Prediction.git
+cd Stock-Prediction
 ```
 
 Install libraries
